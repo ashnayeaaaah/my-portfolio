@@ -22,7 +22,7 @@ HTML5, CSS3 (Flexbox, Grid, media queries), vanilla JavaScript, JSON, GitHub Pag
 Add a new object to the `projects` array in `data/portfolio.json` (title, description, image, imageAlt, technologies, link) and refresh. No HTML or JavaScript changes are needed.
 
 ## Links
-- Repository: [https://github.com/your-username/your-repo](https://github.com/ashnayeaaaah/my-portfolio/tree/main/Academia_Ashnea_CSFV1)
+- Repository:(https://github.com/ashnayeaaaah/my-portfolio/tree/main/Academia_Ashnea_CSFV1)
 - Live site: https://your-username.github.io/your-repo/
 
 ## Screenshots
