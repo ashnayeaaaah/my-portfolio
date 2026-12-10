@@ -1,6 +1,6 @@
 # Portfolio: Your Name
 
-**Name:** Academia, Ashnea Anezka G. (CSFV1)
+**Namw:** Academia, Ashnea Anezka G. (CSFV1)
 **Course:** IT 110 Final Project
 
 ## Description
@@ -22,8 +22,8 @@ HTML5, CSS3 (Flexbox, Grid, media queries), vanilla JavaScript, JSON, GitHub Pag
 Add a new object to the `projects` array in `data/portfolio.json` (title, description, image, imageAlt, technologies, link) and refresh. No HTML or JavaScript changes are needed.
 
 ## Links
-- Repository:(https://github.com/ashnayeaaaah/my-portfolio/tree/main/Academia_Ashnea_CSFV1)
-- Live site: https://your-username.github.io/your-repo/
+- Repository: [Academia_Ashnea_CSFV1](https://github.com/ashnayeaaaah/my-portfolio/tree/main/Academia_Ashnea_CSFV1)
+- Live site: https://ashnayeaaaah.github.io/my-portfolio/
 
 ## Screenshots
 ![Desktop view](screenshots/desktop.png)
