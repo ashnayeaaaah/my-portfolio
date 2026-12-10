@@ -1,6 +1,6 @@
 # Portfolio: Your Name
 
-**Namw:** Academia, Ashnea Anezka G. (CSFV1)
+**Name:** Academia, Ashnea Anezka G. (CSFV1)
 **Course:** IT 110 Final Project
 
 ## Description
