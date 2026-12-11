@@ -1,0 +1,125 @@
+{
+  "personalInfo": {
+    
+    "fullName": "Ashnea Anezka G. Academia",
+    "role": "IT Student and Aspiring Web Developer",
+    "tagline": "I build small, clear websites and care about how they work.",
+    "profileImage": "images/profile.jpg",
+    "profileAlt": "Illustrated profile placeholder; replace with your own portrait before submission",
+    "ctaText": "See my projects",
+    "ctaLink": "#projects",
+    "about": [
+      "I am an Information Technology student who enjoys learning new technologies and creating simple, useful websites. I am passionate about improving my programming skills, exploring web development, and gaining experience through different projects. My goal is to become a skilled web developer and continue growing in the field of technology."
+    ],
+    "interests": [
+      "Web development",
+      "Photography",
+      "Drawing",
+      "Darts"
+    ],
+    "goals": "Graduate with honors and work as a front-end developer."
+  },
+  "socialLinks": [
+    {
+      "label": "Email",
+      "url": "mailto:academiaash10@gmail.com",
+      "text": "academiaash10@gmail.com"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/ashnayeaaaah",
+      "text": "github.com/ashnayeaaaah"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/ashnea-anezka-academia-74508937a/",
+      "text": "linkedin.com/in/ashnea-anezka-academia"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Front-end",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ]
+    },
+    {
+      "category": "Tools",
+      "items": [
+        "Git",
+        "GitHub",
+        "VS Code"
+      ]
+    },
+    {
+      "category": "Soft skills",
+      "items": [
+        "Teamwork",
+        "Time management",
+        "Problem solving"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "program": "Bachelor of Science in Information Technology",
+      "institution": "Caraga State University",
+      "years": "2024 – Present",
+      "description": "Coursework in web systems, programming fundamentals, and databases."
+    },
+    {
+      "program": "Senior High School",
+      "institution": "Butuan City Senior High School - Stand Alone",
+      "years": "2022 – 2024",
+      "description": "Completed senior high school education with a focus on Science, Technology, Engineering and Mathematics academic development."
+    },
+    {
+      "program": "Elementary School",
+      "institution": "Ampayon Central Elementary School",
+      "years": "2018 – 2022",
+      "description": "Developed foundational knowledge, communication skills, and academic competencies."
+    },
+    {
+      "program": "Web Development Training",
+      "institution": "Online Learning / Self-Paced",
+      "years": "2025 – Present",
+      "description": "Learning HTML, CSS, JavaScript, responsive web design, and front-end development."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Thesis Archive Management System",
+      "description": "A team project: a web-based archive for managing, storing, and searching academic thesis documents.",
+      "image": "images/project1.jpg",
+      "imageAlt": "Cover graphic with the title Thesis Archive Management System",
+      "technologies": [
+        "Java",
+        "PostgreSQL"
+      ],
+      "link": "https://github.com/JovanRom20/student-archive-system-portal"
+    },
+    {
+      "title": "Lakbay Caraga",
+      "description": "A team project hosted on GitHub. See the repository for the source code and details.",
+      "image": "images/project2.jpg",
+      "imageAlt": "Cover graphic with the title Lakbay Caraga",
+      "technologies": [
+        "Web"
+      ],
+      "link": "https://github.com/Jeahlabastida/Lakbay-Caraga"
+    },
+    {
+      "title": "CSU Planner",
+      "description": "CSU Planner is a web-based system designed to manage, store, and organize academic thesis documents.",
+      "image": "images/project3.jpg",
+      "imageAlt": "Cover graphic with the title Thesis Archive Management System",
+      "technologies": [
+        "Java",
+        "PostgreSQL"
+      ],
+      "link": "https://drive.google.com/file/d/1Ibsk33v0Tt3V6NZ2mZ5JhanUId-XW9Wx/view?usp=sharing"
+    }
+  ]
+}
